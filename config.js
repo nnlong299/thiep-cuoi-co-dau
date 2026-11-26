@@ -2,7 +2,7 @@
 window.WEDDING = {
   // Ngày giờ lễ (giờ Việt Nam)
   dateISO: "2026-12-19T10:00:00+07:00",
-  title: "Đám cưới Ngọc Hân & Nhật Long",
+  title: "Lễ Vu Quy Ngọc Hân & Nhật Long",
   location: "Tại nhà",
   lat: 10.356774,
   lng: 106.420428,
