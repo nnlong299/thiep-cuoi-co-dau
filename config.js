@@ -11,7 +11,7 @@ window.WEDDING = {
   youtubeId: "AWKUF7xhuIw",
 
   // Dán URL Web App của Google Apps Script vào đây (xem README.md)
-  rsvpEndpoint: "",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbx_gdhFteSRLYy27i1ILjWrFtG28rj5rUIEJhbRht0dgnBaqRiEfxkH8-qKsycTh3Ad/exec",
 
   // Theme mặc định: "sage" | "forest" | "mint"
   defaultTheme: "sage",
