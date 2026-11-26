@@ -4,8 +4,8 @@ window.WEDDING = {
   dateISO: "2026-12-19T10:00:00+07:00",
   title: "Đám cưới Ngọc Hân & Nhật Long",
   location: "Tại nhà",
-  lat: 10.347403,
-  lng: 106.525732,
+  lat: 10.356774,
+  lng: 106.420428,
 
   // Nhạc nền: ID video YouTube (từ https://youtu.be/AWKUF7xhuIw)
   youtubeId: "AWKUF7xhuIw",
