@@ -18,8 +18,11 @@ window.WEDDING = {
 
   // Ảnh: couple.jpg = ảnh trong khung vòm; gallery = album.
   cover: "images/couple.jpg",
+  // Thứ tự quyết định bố cục. Ảnh trong galleryWide chiếm 2 ô (dùng cho ảnh ngang).
+  // Tổng số ô = số ảnh + số ảnh wide phải chia hết cho 3 thì hàng cuối mới kín.
   gallery: [
-    "images/p01.jpg", "images/p02.jpg", "images/p03.jpg", "images/p05.jpg", "images/p06.jpg",
+    "images/p02.jpg", "images/p01.jpg", "images/p06.jpg", "images/p03.jpg", "images/p05.jpg",
     "images/p07.jpg", "images/p08.jpg", "images/p09.jpg", "images/p10.jpg", "images/p11.jpg"
-  ]
+  ],
+  galleryWide: ["images/p02.jpg", "images/p06.jpg"]
 };

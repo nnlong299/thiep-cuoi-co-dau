@@ -28,7 +28,7 @@
 
   const grid = $("#gallery-grid");
   C.gallery.forEach((src) => {
-    const d = document.createElement("div"); d.className = "ph";
+    const d = document.createElement("div"); d.className = "ph" + ((C.galleryWide || []).includes(src) ? " wide" : "");
     const i = document.createElement("img"); i.loading = "lazy"; i.alt = "Ảnh cưới";
     i.onerror = () => d.remove();
     d.appendChild(i);
