@@ -96,19 +96,6 @@
   }
   tick(); setInterval(tick, 1000);
 
-  /* ---------- Add to calendar (.ics) ---------- */
-  $("#calBtn").addEventListener("click", (e) => {
-    e.preventDefault();
-    const s = new Date(C.dateISO), en = new Date(s.getTime() + 3 * 36e5);
-    const f = (d) => d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
-    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "BEGIN:VEVENT",
-      `DTSTART:${f(s)}`, `DTEND:${f(en)}`, `SUMMARY:${C.title}`,
-      `LOCATION:${C.location} (${C.lat},${C.lng})`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-    a.download = "dam-cuoi.ics"; a.click();
-  });
-
   /* ---------- RSVP form ---------- */
   const form = $("#rsvpForm"), msg = $("#formMsg"), btn = $("#submitBtn");
   function say(t, ok) { msg.textContent = t; msg.className = "form-msg " + (ok ? "ok" : "err"); }
